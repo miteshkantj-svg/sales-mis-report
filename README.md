@@ -37,6 +37,7 @@ Code: [`sales_mis_report.py`](sales_mis_report.py)
 ### 1. Slow first half, strong second half
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2563eb"}}}}%%
 xychart-beta
     title "Monthly revenue (Rs lakh)"
     x-axis [Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec, Jan, Feb, Mar]
@@ -68,6 +69,7 @@ Indore and Bhopal bring in 55% of revenue. Jabalpur is the only region clearly b
 ### 3. Category mix
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#2563eb", "pie2": "#16a34a", "pie3": "#f59e0b", "pie4": "#9333ea", "pieStrokeColor": "#ffffff", "pieSectionTextColor": "#ffffff"}}}%%
 pie title Revenue share by category
     "Tyres" : 43.0
     "Batteries" : 24.9
